@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="SceneController">
+   <children>
+      <Button fx:id="matchButtonDC" layoutX="229.0" layoutY="119.0" mnemonicParsing="false" onAction="#MatchButtonDC" text="Match Aids" />
+      <Label layoutX="165.0" layoutY="58.0" text="Distribution center Page">
+         <font>
+            <Font name="System Bold" size="22.0" />
+         </font>
+      </Label>
+      <Button fx:id="exitButtonDC" layoutX="232.0" layoutY="226.0" mnemonicParsing="false" onAction="#ExitButtonDC" text="Exit" />
+      <Button fx:id="viewAidsDC" layoutX="232.0" layoutY="174.0" mnemonicParsing="false" onAction="#ViewAidsDC" text="View the list of aids" />
+   </children>
+</AnchorPane>

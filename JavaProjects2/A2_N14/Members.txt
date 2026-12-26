@@ -1,0 +1,15 @@
+TASK DISTRIBUTION
+No        ID         Name                          Role
+Member 1  1201101761 ILYANI SHAHNAZ BINTI SHUKOR - FIFO (first-in-first-out)
+                                                 - Priority.java
+                                                 - DC.java
+
+Member 2  1201101864 AFIF DZAKIRIN BIN MOHD AZLI - Priority – an NGO with higher manpower will have higher priority.
+                                                 - Priority.java
+                                                 - DC.java
+
+Member 3  1201101522 RAFIE BIN RAUZAN            - Java documentation
+                                                 - Queue.java
+
+Member 4  1201101871 MUHAMMAD ZAFRI BIN MARWAN   - Java documentation
+                                                 - Queue.java

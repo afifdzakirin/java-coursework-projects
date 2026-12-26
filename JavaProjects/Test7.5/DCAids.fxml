@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="SceneController">
+   <children>
+      <ListView fx:id="list6DC" layoutX="489.0" layoutY="88.0" prefHeight="251.0" prefWidth="94.0" />
+      <Label layoutX="175.0" layoutY="24.0" text="Distribution center view aids">
+         <font>
+            <Font name="System Bold" size="15.0" />
+         </font>
+      </Label>
+      <ListView fx:id="list5DC" layoutX="395.0" layoutY="88.0" prefHeight="251.0" prefWidth="94.0" />
+      <ListView fx:id="list4DC" layoutX="301.0" layoutY="88.0" prefHeight="251.0" prefWidth="94.0" />
+      <ListView fx:id="list3DC" layoutX="207.0" layoutY="87.0" prefHeight="251.0" prefWidth="94.0" />
+      <ListView fx:id="list2DC" layoutX="112.0" layoutY="87.0" prefHeight="251.0" prefWidth="94.0" />
+      <ListView fx:id="list1DC" layoutX="17.0" layoutY="88.0" prefHeight="251.0" prefWidth="94.0" />
+      <Label layoutX="17.0" layoutY="56.0" text="Donor" />
+      <Label layoutX="111.0" layoutY="56.0" text="Phone" />
+      <Label layoutX="489.0" layoutY="57.0" text="Manpower" />
+      <Label layoutX="395.0" layoutY="57.0" text="NGO" />
+      <Label layoutX="301.0" layoutY="57.0" text="Quantity" />
+      <Label layoutX="206.0" layoutY="56.0" text="Aids" />
+      <Label layoutX="17.0" layoutY="352.0" text="Guidance: C = Clothes, M = Medicine, S = Shoes, T = Tissue" />
+      <Button fx:id="backButtonDC" layoutX="442.0" layoutY="348.0" mnemonicParsing="false" onAction="#BackButtonDC" text="Back" />
+   </children>
+</AnchorPane>
